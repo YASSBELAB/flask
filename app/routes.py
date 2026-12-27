@@ -7,7 +7,7 @@ items = []
 
 @app.route('/')
 def hello():
-    return "Hello, Flask!"
+    return "Bienvenue dans le TP Docker - Version 2"
 
 @app.route('/items', methods=['GET'])
 def get_items():
@@ -25,3 +25,9 @@ def add_item():
     item = request.get_json()
     items.append(item)
     return {'message': 'Item added successfully'}, 201
+@app.route('/student-info')
+def student_info():
+    return {
+        "student_id": "YOUR_STUDENT_ID",
+        "version": "2"
+    }
